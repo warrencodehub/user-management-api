@@ -1,0 +1,1 @@
+A simple RESTful API for managing users with CRUD operations, built with Node.js, Express, and GitHub Copilot. Features middleware, modular structure, and easy-to-extend code.
